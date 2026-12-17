@@ -532,6 +532,16 @@ const MENU = {
       }
     },
     {
+      id: 'hancer-konagi',
+      cat: 'baklava',
+      tr: 'Hançer Konağı',
+      en: 'Hancer Konagi',
+      desc: {
+        tr: 'Porsiyon 3 adet verilmektedir.',
+        en: 'Served as a portion of 3 pieces.'
+      }
+    },
+    {
       id: 'fistikli-kerebic',
       cat: 'kerebic',
       tr: 'Fıstıklı Kerebiç',
